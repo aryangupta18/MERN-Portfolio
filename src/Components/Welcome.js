@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 
 function Welcome() {
   return (
@@ -11,8 +11,12 @@ function Welcome() {
         </p>
 
         <div class="hero-actions">
-          <a class="btn primary" href="projects.html">View Projects</a>
-          <a class="btn ghost" href="contact.html">Contact Me</a>
+          <a class="btn primary" href="projects.html">
+            View Projects
+          </a>
+          <a class="btn ghost" href="contact.html">
+            Contact Me
+          </a>
         </div>
 
         <div class="hero-stats">
@@ -31,7 +35,7 @@ function Welcome() {
         </div>
       </section>
     </main>
-  )
+  );
 }
 
-export default Welcome
+export default Welcome;
